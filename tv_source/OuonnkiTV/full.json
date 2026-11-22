@@ -24,6 +24,14 @@
     "isEnabled": true
   },
   {
+    "id": "www-hongniuzy-com",
+    "name": "红牛资源",
+    "url": "https://www.hongniuzy2.com/api.php/provide/vod",
+    "detailUrl": "https://www.hongniuzy2.com/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
     "id": "caiji-moduapi-cc",
     "name": "魔都动漫",
     "url": "https://caiji.moduapi.cc/api.php/provide/vod",
@@ -80,14 +88,6 @@
     "isEnabled": true
   },
   {
-    "id": "hsckzy-xyz",
-    "name": "黄色仓库",
-    "url": "https://hsckzy.xyz/api.php/provide/vod",
-    "detailUrl": "https://hsckzy.xyz/api.php/provide/vod",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
     "id": "apidanaizi-com",
     "name": "大奶子",
     "url": "https://apidanaizi.com/api.php/provide/vod",
@@ -136,6 +136,30 @@
     "isEnabled": true
   },
   {
+    "id": "doudouzy-com",
+    "name": "豆豆资源",
+    "url": "https://api.douapi.cc/api.php/provide/vod",
+    "detailUrl": "https://api.douapi.cc/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
+    "id": "didizy-com",
+    "name": "滴滴资源",
+    "url": "https://api.ddapi.cc/api.php/provide/vod",
+    "detailUrl": "https://api.ddapi.cc/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
+    "id": "heiliaozy-cc",
+    "name": "黑料资源",
+    "url": "https://www.heiliaozyapi.com/api.php/provide/vod",
+    "detailUrl": "https://www.heiliaozyapi.com/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
     "id": "thzy8-me",
     "name": "桃花资源",
     "url": "https://thzy1.me/api.php/provide/vod",
@@ -168,6 +192,14 @@
     "isEnabled": true
   },
   {
+    "id": "__candidate__jipinvip1-com",
+    "name": "新极品资源站",
+    "url": "https://jipinvip1.com/api.php/provide/vod/",
+    "detailUrl": "https://jipinvip1.com/api.php/provide/vod/",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
     "id": "__candidate__jyzyapi-com",
     "name": "金鹰资源站",
     "url": "https://jyzyapi.com/provide/vod/",
@@ -196,14 +228,6 @@
     "name": "百花资源站",
     "url": "https://bhziyuan.com/api.php/provide/vod",
     "detailUrl": "https://bhziyuan.com/api.php/provide/vod",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
-    "id": "__candidate__hsckzy888-com",
-    "name": "X色仓库资源",
-    "url": "https://hsckzy888.com/api.php/provide/vod",
-    "detailUrl": "https://hsckzy888.com/api.php/provide/vod",
     "timeout": 5000,
     "isEnabled": true
   }
