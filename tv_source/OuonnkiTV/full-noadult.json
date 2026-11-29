@@ -40,14 +40,6 @@
     "isEnabled": true
   },
   {
-    "id": "__candidate__jipinvip1-com",
-    "name": "新极品资源站",
-    "url": "https://jipinvip1.com/api.php/provide/vod/",
-    "detailUrl": "https://jipinvip1.com/api.php/provide/vod/",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
     "id": "__candidate__jyzyapi-com",
     "name": "金鹰资源站",
     "url": "https://jyzyapi.com/provide/vod/",
