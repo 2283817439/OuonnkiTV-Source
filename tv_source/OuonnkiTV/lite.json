@@ -1,13 +1,5 @@
 [
   {
-    "id": "__candidate__bhziyuan-com",
-    "name": "百花资源站",
-    "url": "https://bhziyuan.com/api.php/provide/vod",
-    "detailUrl": "https://bhziyuan.com/api.php/provide/vod",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
     "id": "__candidate__jyzyapi-com",
     "name": "金鹰资源站",
     "url": "https://jyzyapi.com/provide/vod/",
@@ -24,6 +16,14 @@
     "isEnabled": true
   },
   {
+    "id": "__candidate__bhziyuan-com",
+    "name": "百花资源站",
+    "url": "https://bhziyuan.com/api.php/provide/vod",
+    "detailUrl": "https://bhziyuan.com/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
     "id": "__candidate__www-gdlsp-com",
     "name": "香系源资源站",
     "url": "https://www.gdlsp.com/api/json.php",
@@ -32,18 +32,18 @@
     "isEnabled": true
   },
   {
-    "id": "iqiyizyapi-com",
-    "name": "爱奇艺",
-    "url": "https://iqiyizyapi.com/api.php/provide/vod",
-    "detailUrl": "https://iqiyizyapi.com/api.php/provide/vod",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
     "id": "__candidate__fqzy-me",
     "name": "番茄资源站",
     "url": "https://fqzy.me/api.php/provide/vod/",
     "detailUrl": "https://fqzy.me/api.php/provide/vod/",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
+    "id": "iqiyizyapi-com",
+    "name": "爱奇艺",
+    "url": "https://iqiyizyapi.com/api.php/provide/vod",
+    "detailUrl": "https://iqiyizyapi.com/api.php/provide/vod",
     "timeout": 5000,
     "isEnabled": true
   },
@@ -68,14 +68,6 @@
     "name": "魔都资源",
     "url": "https://www.mdzyapi.com/api.php/provide/vod",
     "detailUrl": "https://www.mdzyapi.com/api.php/provide/vod",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
-    "id": "__candidate__jipinvip1-com",
-    "name": "新极品资源站",
-    "url": "https://jipinvip1.com/api.php/provide/vod/",
-    "detailUrl": "https://jipinvip1.com/api.php/provide/vod/",
     "timeout": 5000,
     "isEnabled": true
   }
