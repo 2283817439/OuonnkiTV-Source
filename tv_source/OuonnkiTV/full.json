@@ -16,6 +16,14 @@
     "isEnabled": true
   },
   {
+    "id": "www-maoyanzy-com",
+    "name": "猫眼资源",
+    "url": "https://api.maoyanapi.top/api.php/provide/vod",
+    "detailUrl": "https://api.maoyanapi.top/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
     "id": "www-moduzy-net",
     "name": "魔都资源",
     "url": "https://www.mdzyapi.com/api.php/provide/vod",
@@ -76,14 +84,6 @@
     "name": "老色逼",
     "url": "https://apilsbzy1.com/api.php/provide/vod",
     "detailUrl": "https://apilsbzy1.com/api.php/provide/vod",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
-    "id": "xiaojizy-live",
-    "name": "小鸡资源",
-    "url": "https://api.xiaojizy.live/provide/vod",
-    "detailUrl": "https://api.xiaojizy.live/provide/vod",
     "timeout": 5000,
     "isEnabled": true
   },
@@ -224,6 +224,14 @@
     "isEnabled": true
   },
   {
+    "id": "__candidate__jipinvip1-com",
+    "name": "新极品资源站",
+    "url": "https://jipinvip1.com/api.php/provide/vod/",
+    "detailUrl": "https://jipinvip1.com/api.php/provide/vod/",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
     "id": "__candidate__jyzyapi-com",
     "name": "金鹰资源站",
     "url": "https://jyzyapi.com/provide/vod/",
@@ -256,10 +264,10 @@
     "isEnabled": true
   },
   {
-    "id": "__candidate__www-gdlsp-com",
-    "name": "香系源资源站",
-    "url": "https://www.gdlsp.com/api/json.php",
-    "detailUrl": "https://www.gdlsp.com/api/json.php",
+    "id": "__candidate__hsckzy888-com",
+    "name": "X色仓库资源",
+    "url": "https://hsckzy888.com/api.php/provide/vod",
+    "detailUrl": "https://hsckzy888.com/api.php/provide/vod",
     "timeout": 5000,
     "isEnabled": true
   }
