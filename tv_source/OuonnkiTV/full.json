@@ -270,5 +270,13 @@
     "detailUrl": "https://hsckzy888.com/api.php/provide/vod",
     "timeout": 5000,
     "isEnabled": true
+  },
+  {
+    "id": "__candidate__www-gdlsp-com",
+    "name": "香系源资源站",
+    "url": "https://www.gdlsp.com/api/json.php",
+    "detailUrl": "https://www.gdlsp.com/api/json.php",
+    "timeout": 5000,
+    "isEnabled": true
   }
 ]
