@@ -16,18 +16,10 @@
     "isEnabled": true
   },
   {
-    "id": "www-maoyanzy-com",
-    "name": "猫眼资源",
-    "url": "https://api.maoyanapi.top/api.php/provide/vod",
-    "detailUrl": "https://api.maoyanapi.top/api.php/provide/vod",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
-    "id": "cj-lzcaiji-com",
-    "name": "量子资源",
-    "url": "https://cj.lzcaiji.com/api.php/provide/vod",
-    "detailUrl": "https://cj.lzcaiji.com/api.php/provide/vod",
+    "id": "360zy-com",
+    "name": "360 资源",
+    "url": "https://360zyzz.com/api.php/provide/vod",
+    "detailUrl": "https://360zyzz.com/api.php/provide/vod",
     "timeout": 5000,
     "isEnabled": true
   },
@@ -36,6 +28,14 @@
     "name": "魔都资源",
     "url": "https://www.mdzyapi.com/api.php/provide/vod",
     "detailUrl": "https://www.mdzyapi.com/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
+    "id": "ffzyapi-com",
+    "name": "非凡资源",
+    "url": "https://api.ffzyapi.com/api.php/provide/vod",
+    "detailUrl": "https://api.ffzyapi.com/api.php/provide/vod",
     "timeout": 5000,
     "isEnabled": true
   },
@@ -64,18 +64,10 @@
     "isEnabled": true
   },
   {
-    "id": "lzizy-net",
-    "name": "量子影视",
-    "url": "https://cj.lziapi.com/api.php/provide/vod",
-    "detailUrl": "https://cj.lziapi.com/api.php/provide/vod",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
-    "id": "1080zyk4-com",
-    "name": "优质资源",
-    "url": "https://api.yzzy-api.com/inc/apijson.php",
-    "detailUrl": "https://api.yzzy-api.com/inc/apijson.php",
+    "id": "__candidate__360zy-com",
+    "name": "360资源站",
+    "url": "https://360zy.com/api.php/provide/vod/",
+    "detailUrl": "https://360zy.com/api.php/provide/vod/",
     "timeout": 5000,
     "isEnabled": true
   },
@@ -96,10 +88,10 @@
     "isEnabled": true
   },
   {
-    "id": "__candidate__fqzy-me",
-    "name": "番茄资源站",
-    "url": "https://fqzy.me/api.php/provide/vod/",
-    "detailUrl": "https://fqzy.me/api.php/provide/vod/",
+    "id": "__candidate__ffzy5-tv",
+    "name": "非凡资源站",
+    "url": "https://ffzy5.tv/api.php/provide/vod/",
+    "detailUrl": "https://ffzy5.tv/api.php/provide/vod/",
     "timeout": 5000,
     "isEnabled": true
   },
