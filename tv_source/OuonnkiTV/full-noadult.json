@@ -16,10 +16,18 @@
     "isEnabled": true
   },
   {
-    "id": "dyttzyapi-com",
-    "name": "电影天堂",
-    "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-    "detailUrl": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+    "id": "www-maoyanzy-com",
+    "name": "猫眼资源",
+    "url": "https://api.maoyanapi.top/api.php/provide/vod",
+    "detailUrl": "https://api.maoyanapi.top/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
+    "id": "cj-lzcaiji-com",
+    "name": "量子资源",
+    "url": "https://cj.lzcaiji.com/api.php/provide/vod",
+    "detailUrl": "https://cj.lzcaiji.com/api.php/provide/vod",
     "timeout": 5000,
     "isEnabled": true
   },
@@ -72,10 +80,34 @@
     "isEnabled": true
   },
   {
+    "id": "lzizy-net",
+    "name": "量子影视",
+    "url": "https://cj.lziapi.com/api.php/provide/vod",
+    "detailUrl": "https://cj.lziapi.com/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
+    "id": "1080zyk4-com",
+    "name": "优质资源",
+    "url": "https://api.yzzy-api.com/inc/apijson.php",
+    "detailUrl": "https://api.yzzy-api.com/inc/apijson.php",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
     "id": "__candidate__360zy-com",
     "name": "360资源站",
     "url": "https://360zy.com/api.php/provide/vod/",
     "detailUrl": "https://360zy.com/api.php/provide/vod/",
+    "timeout": 5000,
+    "isEnabled": true
+  },
+  {
+    "id": "__candidate__jipinvip1-com",
+    "name": "新极品资源站",
+    "url": "https://jipinvip1.com/api.php/provide/vod/",
+    "detailUrl": "https://jipinvip1.com/api.php/provide/vod/",
     "timeout": 5000,
     "isEnabled": true
   },
@@ -108,14 +140,6 @@
     "name": "百花资源站",
     "url": "https://bhziyuan.com/api.php/provide/vod",
     "detailUrl": "https://bhziyuan.com/api.php/provide/vod",
-    "timeout": 5000,
-    "isEnabled": true
-  },
-  {
-    "id": "__candidate__www-gdlsp-com",
-    "name": "香系源资源站",
-    "url": "https://www.gdlsp.com/api/json.php",
-    "detailUrl": "https://www.gdlsp.com/api/json.php",
     "timeout": 5000,
     "isEnabled": true
   }
